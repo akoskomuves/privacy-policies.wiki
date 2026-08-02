@@ -1,3 +1,7 @@
+> **The current version of this document lives at [www.meritvalue.com/terms](https://www.meritvalue.com/terms).**
+> That copy is canonical and is kept in step with the code it describes. This page
+> is a mirror and may lag.
+
 # Terms of Service for MeritValue
 
 **Effective Date: August 1, 2026**
@@ -78,7 +82,7 @@ Nothing in these Terms excludes or limits liability that cannot be excluded or l
 
 ## 12. Privacy
 
-Your use of the App is also governed by our [Privacy Policy](https://github.com/akoskomuves/privacy-policies/wiki/MeritValue-Privacy-Policy).
+Your use of the App is also governed by our [Privacy Policy](https://www.meritvalue.com/privacy).
 
 ## 13. Termination
 

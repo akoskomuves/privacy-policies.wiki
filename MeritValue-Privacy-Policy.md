@@ -1,3 +1,7 @@
+> **The current version of this document lives at [www.meritvalue.com/privacy](https://www.meritvalue.com/privacy).**
+> That copy is canonical and is kept in step with the code it describes. This page
+> is a mirror and may lag.
+
 # Privacy Policy
 
 **Last Updated: August 1, 2026**
